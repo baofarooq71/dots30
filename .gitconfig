@@ -1,0 +1,6 @@
+[user]
+	name = Bao Farooq
+	email = baofarooq71@users.noreply.github.com
+[alias]
+	st = status -sb
+	co = checkout
